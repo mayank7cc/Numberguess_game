@@ -1,7 +1,7 @@
 package com.mycompany.loops_game;
 import java.util.*;
 
-public class Loops_Game {
+public class Loops_Game{
 
     @SuppressWarnings("resource")
     public static void main(String[] args) {
